@@ -14,3 +14,15 @@ with dummy endpoints so development can proceed even without Python/Anaconda ins
 
 The goal is to create a unified forecasting portal that allows comparison, experimentation, 
 and operational visualization of multiple modelling approaches.
+
+The objective of this platform is to provide a unified, extensible environment to:
+
+• Visualize river forecasts from multiple modelling paradigms  
+• Experiment with new ML-based forecasting approaches  
+• Compare traditional conceptual models (e.g. FEWS) with data-driven methods  
+• Provide actionable hydrological insights for flood and water resource management  
+• Serve as a sandbox for prototyping AI-integrated hydrological tools
+
+The platform is designed to grow:
+today it displays data from Google Flood Hub and FEWS,
+and in the future it will incorporate local neural models trained on national datasets.
